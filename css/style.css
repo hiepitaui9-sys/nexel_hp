@@ -407,6 +407,8 @@ ul, ol {
   mask-image: linear-gradient(to right, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 100%);
   -webkit-mask-size: 200% 100%;
   mask-size: 200% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
   -webkit-mask-position: 120% 0;
   mask-position: 120% 0;
 }
